@@ -32,4 +32,4 @@ Construyo y opero aplicaciones web de punta a punta: desde la especificación y 
 
 ### Contacto
 
-[LinkedIn](https://www.linkedin.com/in/juancarloshernandez-ai-data) · [GitHub](https://github.com/juanchodez/juanchodez)
+[LinkedIn](https://www.linkedin.com/in/juancarloshernandez-ai-data) · [GitHub](https://github.com/juanchodez/juanchodez) · [Email](juanc.nandez@gmail.com)
