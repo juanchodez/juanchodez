@@ -3,7 +3,7 @@
 **Ingeniero de Software Full Stack** · TypeScript · React · Node.js · PostgreSQL · Azure
 📍 Bogotá, Colombia
 
-Construyo y opero aplicaciones web de punta a punta: desde la especificación y el modelo de datos hasta el despliegue en la nube. Más de 8 años en TI, combinando desarrollo full stack, infraestructura en Azure y trabajo con datos. Hoy me enfoco en el desarrollo nativo con IA (Claude, Skills, Spec-Driven Development) y en la orquestación de agentes.
+Construyo y opero aplicaciones web de punta a punta: desde la especificación y el modelo de datos hasta el despliegue en la nube. Más de 6 años en TI, combinando desarrollo full stack, infraestructura en Azure y trabajo con datos. Hoy me enfoco en el desarrollo nativo con IA (Claude, Skills, Spec-Driven Development) y en la orquestación de agentes.
 
 ---
 
@@ -32,4 +32,4 @@ Construyo y opero aplicaciones web de punta a punta: desde la especificación y 
 
 ### Contacto
 
-[LinkedIn](https://www.linkedin.com/in/juan-hernandez-8314b93b) · [GitHub](https://github.com/juanchodez)
+[LinkedIn](www.linkedin.com/in/juancarloshernandez-ai-data) · [GitHub](https://github.com/juanchodez/juanchodez)
